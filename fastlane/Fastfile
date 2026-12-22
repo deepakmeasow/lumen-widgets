@@ -1,0 +1,29 @@
+default_platform(:android)
+
+platform :android do
+  desc "Run unit tests and build debug APK"
+  lane :ci do
+    gradle(task: "testDebugUnitTest assembleDebug")
+  end
+
+  desc "Build signed release AAB and upload metadata + bundle to Play Console Internal Testing"
+  lane :internal do
+    gradle(task: "clean bundleRelease")
+    upload_to_play_store(
+      track: "internal",
+      aab: "app/build/outputs/bundle/release/app-release.aab",
+      metadata_path: "play-store/metadata",
+      skip_upload_images: false,
+      skip_upload_screenshots: false
+    )
+  end
+
+  desc "Promote internal build to production"
+  lane :release do
+    upload_to_play_store(
+      track: "internal",
+      track_promote_to: "production",
+      metadata_path: "play-store/metadata"
+    )
+  end
+end

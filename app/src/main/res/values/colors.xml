@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lumen_brand_indigo">#5B5CE6</color>
+    <color name="lumen_brand_violet">#8B5CF6</color>
+    <color name="lumen_brand_cyan">#22D3EE</color>
+    <color name="lumen_surface_dark">#0D0F16</color>
+    <color name="lumen_surface_light">#F6F7FB</color>
+</resources>

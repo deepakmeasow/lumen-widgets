@@ -1,0 +1,2 @@
+json_key_file(ENV["PLAY_STORE_JSON_KEY_PATH"] || "play-store-service-account.json")
+package_name("app.lumen.widgets")

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top-left large bento glass tile -->
+    <path
+        android:fillColor="#EBF5FF"
+        android:fillAlpha="0.22"
+        android:pathData="M34,30h21c2.2,0 4,1.8 4,4v21c0,2.2 -1.8,4 -4,4H34c-2.2,0 -4,-1.8 -4,-4V34c0,-2.2 1.8,-4 4,-4z"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="1.2" />
+    <!-- Top-right prism spark tile -->
+    <path
+        android:pathData="M65,30h9c2.2,0 4,1.8 4,4v11c0,2.2 -1.8,4 -4,4h-9c-2.2,0 -4,-1.8 -4,-4V34c0,-2.2 1.8,-4 4,-4z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="78"
+                android:endY="49"
+                android:startX="61"
+                android:startY="30"
+                android:type="linear">
+                <item android:color="#22D3EE" android:offset="0.0" />
+                <item android:color="#818CF8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Bottom-left slim pill tile -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.9"
+        android:pathData="M34,63h21c2.2,0 4,1.8 4,4v7c0,2.2 -1.8,4 -4,4H34c-2.2,0 -4,-1.8 -4,-4v-7c0,-2.2 1.8,-4 4,-4z" />
+    <!-- Bottom-right tall radiant tile -->
+    <path
+        android:pathData="M65,53h9c2.2,0 4,1.8 4,4v17c0,2.2 -1.8,4 -4,4h-9c-2.2,0 -4,-1.8 -4,-4V57c0,-2.2 1.8,-4 4,-4z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="78"
+                android:endY="78"
+                android:startX="61"
+                android:startY="53"
+                android:type="linear">
+                <item android:color="#A78BFA" android:offset="0.0" />
+                <item android:color="#F472B6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Four-point Gemini-inspired luminous spark inside top-left tile -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44.5,35.5 C45.2,40.5 47.5,43.0 52.5,44.5 C47.5,46.0 45.2,48.5 44.5,53.5 C43.8,48.5 41.5,46.0 36.5,44.5 C41.5,43.0 43.8,40.5 44.5,35.5 Z" />
+    <!-- Crisp micro status dot on slim pill -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M39,70.5m-2.3,0a2.3,2.3 0,1 1,4.6 0a2.3,2.3 0,1 1,-4.6 0" />
+    <path
+        android:fillColor="#1E1B4B"
+        android:fillAlpha="0.35"
+        android:pathData="M44.5,69.5h8.5c0.6,0 1,0.4 1,1s-0.4,1 -1,1h-8.5c-0.6,0 -1,-0.4 -1,-1s0.4,-1 1,-1z" />
+</vector>

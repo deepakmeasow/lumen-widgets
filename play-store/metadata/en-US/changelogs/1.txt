@@ -1,0 +1,6 @@
+Welcome to Lumen Widgets 1.0!
+• 5 responsive Jetpack Glance widget layouts (4×1 Pill, 2×2 Square, 4×2 Brief, 4×3 Bento Hub, 4×2 Focus Stack)
+• 6 design themes: Material You, Frosted Glass, Obsidian Mono, Editorial Paper, Aurora Glow & AMOLED Stealth
+• 10 ready-to-use smart presets
+• Real notifications, system telemetry, Calendar, Media, Usage Stats, custom REST API & Tasker Intent Bridge support
+• Built-in OTP scrubber, Keystore encryption & zero-retention Gemini synthesis

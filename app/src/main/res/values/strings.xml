@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lumen Widgets</string>
+    <string name="notification_listener_label">Lumen Context Reader</string>
+
+    <string name="widget_compact_label">Lumen Pill (4×1)</string>
+    <string name="widget_compact_desc">Sleek single-row AI ticker powered by notifications, settings, and app APIs.</string>
+
+    <string name="widget_square_label">Lumen Square (2×2)</string>
+    <string name="widget_square_desc">Hero metric and concise Gemini synthesis card in 6 customizable styles.</string>
+
+    <string name="widget_brief_label">Lumen Brief (4×2)</string>
+    <string name="widget_brief_desc">Executive daily brief blending alerts, calendar, device telemetry, and REST APIs.</string>
+
+    <string name="widget_hub_label">Lumen Bento Hub (4×3)</string>
+    <string name="widget_hub_desc">Command-center bento grid with AI insights, KPI tiles, and priority actions.</string>
+
+    <string name="widget_focus_label">Lumen Focus Stack (4×2)</string>
+    <string name="widget_focus_desc">Prioritized notification, schedule, and media timeline distilled by Gemini.</string>
+
+    <string name="widget_loading">Synthesizing live context…</string>
+</resources>
